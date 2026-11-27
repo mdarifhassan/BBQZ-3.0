@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Prototype interface for Post-Quantum Cryptography (PQC) key registration" />
+  <meta name="theme-color" content="#4A90E2" />
+  <title>PQC Prototype</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    /* Global Reset & Base */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a { color: #4A90E2; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Layout */
+    header, footer { background: #4A90E2; color: #fff; }
+    header { padding: 1rem 2rem; }
+    header .logo { font-size: 1.5rem; font-weight: 700; }
+    nav ul { list-style: none; display: flex; gap: 1rem; }
+    nav a { font-weight: 600; }
+
+    main { flex: 1; padding: 2rem; max-width: 800px; margin: 0 auto; width: 100%; }
+    .container { background: #fff; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); padding: 2rem; }
+
+    footer { text-align: center; padding: 1rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div class="logo">🔐 PQC Prototype</div>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container" id="register">
+      <h1 style="margin-bottom:1rem;">Register Your PQC Keys</h1>
+      <div id="root"><!-- React will mount here --></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 PQC Prototype. All rights reserved.</p>
+  </footer>
+</body>
+</html>
